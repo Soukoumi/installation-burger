@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#0a0a0c">
   <title>Burger — Télécharger</title>
   <style>
     * { box-sizing: border-box; }
@@ -14,7 +14,7 @@
       place-items: center;
       padding: 24px;
       color: #fff;
-      background: #111;
+      background: #0a0a0c;
       font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     main { width: min(100%, 380px); text-align: center; }
@@ -22,11 +22,10 @@
       width: 96px;
       height: 96px;
       margin: 0 auto 18px;
-      display: grid;
-      place-items: center;
-      border-radius: 28px;
-      background: #f5a623;
-      font-size: 54px;
+      display: block;
+      border-radius: 22px;
+      object-fit: contain;
+      background: #0a0a0c;
     }
     h1 { margin: 0 0 28px; font-size: 2.4rem; }
     .downloads { display: grid; gap: 12px; }
@@ -34,23 +33,23 @@
       display: block;
       padding: 15px 18px;
       border-radius: 12px;
-      color: #171717;
-      background: #fff;
+      color: #fff;
+      background: #e8283c;
       font-weight: 700;
       text-decoration: none;
       transition: transform .15s, background .15s;
     }
-    a:hover { transform: translateY(-2px); background: #f5a623; }
-    a:focus-visible { outline: 3px solid #f5a623; outline-offset: 3px; }
+    a:hover { transform: translateY(-2px); background: #ff4757; }
+    a:focus-visible { outline: 3px solid #ff8fa3; outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
-    <div class="logo" aria-hidden="true">🍔</div>
+    <img class="logo" src="https://raw.githubusercontent.com/Soukoumi/burger/main/icon-512.png" alt="Logo Burger">
     <h1>Burger</h1>
     <div class="downloads">
-      <a href="https://soukoumi.github.io/burger/">Installer sur Android</a>
-      <a href="https://soukoumi.github.io/burger/">Installer sur Windows</a>
+      <a href="https://raw.githubusercontent.com/Soukoumi/burger/main/download/Burger.apk">Télécharger pour Android</a>
+      <a href="https://raw.githubusercontent.com/Soukoumi/burger/main/download/Burger.exe">Télécharger pour Windows</a>
     </div>
   </main>
 </body>
